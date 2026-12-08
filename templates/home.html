@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Disease Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="hero-container">
+
+    <!-- LEFT SIDE -->
+    <div class="hero-left">
+        <h1>YOUR<br>Automated Jute Leaf Disease Classification Using ResNet50 for Precision Agriculture</h1>
+
+        <p>
+            Intelligent disease detection made easy.
+            Upload your image and get instant prediction results.
+        </p>
+
+        <form action="/predict" method="POST" enctype="multipart/form-data">
+            <input type="file" name="file" required>
+            <button type="submit">Analyze Now →</button>
+        </form>
+    </div>
+
+    <!-- RIGHT SIDE IMAGE -->
+    <div class="hero-right">
+        <img src="{{ url_for('static', filename='hero.jpg') }}" alt="Hero Image">
+    </div>
+
+</div>
+
+</body>
+</html>
